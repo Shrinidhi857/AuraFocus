@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AuraFocus</string>
+    <string name="accessibility_description">Real-time focus and app switch monitor for AuraFocus.</string>
+</resources>

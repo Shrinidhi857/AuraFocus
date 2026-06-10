@@ -1,0 +1,6 @@
+{
+  "name": "AuraFocus",
+  "description": "AuraFocus is a premium behavioral monitoring application designed for high-performance individuals seeking cognitive clarity, featuring clean architecture design patterns, Room database integration, and tactile attention visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
